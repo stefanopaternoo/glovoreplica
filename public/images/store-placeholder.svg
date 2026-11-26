@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Negozio Delivery Demo">
+  <rect width="640" height="360" fill="#e6eef1"/>
+  <path d="M170 145h300v150H170z" fill="#fff" stroke="#3d6670" stroke-width="12"/>
+  <path d="M145 145 185 70h270l40 75" fill="#3d6670"/>
+  <path d="M220 180h75v115h-75zM340 180h95v75h-95z" fill="#c6d8dd"/>
+  <path d="M300 180v115" stroke="#3d6670" stroke-width="10"/>
+  <circle cx="320" cy="111" r="20" fill="#fff"/>
+</svg>
